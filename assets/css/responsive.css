@@ -1,0 +1,69 @@
+/* Responsive helpers and breakpoints for project-wide adjustments */
+:root {
+  --primary-color: #2563eb;
+}
+
+/* Base tweaks */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.dashboard-header h1 { font-size: 1.5rem; }
+.sidebar { padding: 15px; }
+.info-card { padding: 18px; }
+.stat-number { font-size: 2rem; }
+
+.table-responsive { overflow-x: auto; }
+
+/* Extra small devices (phones, <576px) */
+@media (max-width: 575.98px) {
+  .dashboard-header { padding: 16px; border-radius: 10px; }
+  .dashboard-header h1 { font-size: 1.1rem; }
+  .sidebar { margin-bottom: 16px; }
+  .nav-link { padding: 8px 10px; font-size: 0.95rem; }
+  .info-card { padding: 12px; }
+  .stat-number { font-size: 1.4rem; }
+}
+
+/* Small devices (landscape phones, >=576px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .dashboard-header { padding: 18px; }
+  .dashboard-header h1 { font-size: 1.25rem; }
+  .stat-number { font-size: 1.6rem; }
+}
+
+/* Medium devices (tablets, >=768px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .dashboard-header { padding: 22px; }
+  .dashboard-header h1 { font-size: 1.4rem; }
+  .sidebar { padding: 18px; }
+}
+
+/* Large devices (desktops, >=992px) */
+@media (min-width: 992px) and (max-width: 1599.98px) {
+  .dashboard-header { padding: 28px; }
+  .dashboard-header h1 { font-size: 1.6rem; }
+  .stat-number { font-size: 2.2rem; }
+}
+
+/* Extra large devices and TVs (>=1600px) */
+@media (min-width: 1600px) {
+  body { font-size: 1.05rem; }
+  .container { max-width: 1600px; }
+  .dashboard-header { padding: 40px; border-radius: 18px; }
+  .dashboard-header h1 { font-size: 2.2rem; }
+  .sidebar { padding: 24px; }
+  .info-card { padding: 28px; }
+  .stat-number { font-size: 3rem; }
+}
+
+/* Very large screens (4K TVs) */
+@media (min-width: 1920px) {
+  body { font-size: 1.1rem; }
+  .dashboard-header h1 { font-size: 2.6rem; }
+  .stat-number { font-size: 3.6rem; }
+}
+
+/* Accessibility / touch targets */
+.nav-link { min-height: 44px; display: flex; align-items: center; }
